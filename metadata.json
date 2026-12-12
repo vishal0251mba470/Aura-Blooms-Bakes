@@ -1,0 +1,8 @@
+{
+  "name": "Aura Blooms & Bakes",
+  "description": "Artisanal patisserie, botanical celebration cakes, and bespoke floral decor atelier.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
